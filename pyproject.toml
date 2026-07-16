@@ -5,12 +5,12 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "pharmover"
 version = "0.1.0"
-description = "PharmOver: Biotech BD Agentic Analytics Platform — 开源管线估值与交易分析引擎 / Open-Source Pipeline Valuation & Deal Analytics Engine (rNPV, comparable deals, Monte Carlo)"
+description = "B.Y. PharmOver: Biotech BD Agentic Analytics Platform — 开源管线估值与交易分析引擎 / Open-Source Pipeline Valuation & Deal Analytics Engine (rNPV, comparable deals, Monte Carlo)"
 readme = "README.md"
 license = {text = "MIT"}
 requires-python = ">=3.10"
 authors = [
-    {name = "PharmOver contributors"}
+    {name = "B.Y. PharmOver contributors"}
 ]
 keywords = ["biotech", "rnpv", "pharma-bd", "sec-edgar", "deal-valuation", "pipeline-analysis"]
 classifiers = [

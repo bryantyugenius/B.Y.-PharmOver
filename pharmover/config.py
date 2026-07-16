@@ -5,7 +5,7 @@ import os
 
 # ── SEC EDGAR ──────────────────────────────────────
 SEC_BASE_URL = "https://data.sec.gov"
-SEC_USER_AGENT = "PharmOver/0.1 (biotech-bd-analytics@example.com)"
+SEC_USER_AGENT = "B.Y.PharmOver/0.1 (biotech-bd-analytics@example.com)"
 SEC_CIK_MAP = {
     "ONC":  "0001042047",   # BeiGene
     "BMY":  "0000014272",   # Bristol-Myers Squibb
