@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project-specific
+data/sec_filings/
+data/pipelines/
+data/financials/
+data/deals/
+*.pdf
+*.html
+!templates/*.html
+
+# Reports (generated)
+*_analysis_report.md
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+.env
