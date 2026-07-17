@@ -26,7 +26,7 @@ def generate_markdown_report(company_name: str, ticker: str,
     report = [
         f"# {company_name} ({ticker}) — BD 管线估值分析",
         f"> 生成时间: {datetime.now().strftime('%Y-%m-%d %H:%M')}",
-        f"> 工具: B.Y. PharmOver v0.1 (开源 Biotech BD 分析平台)",
+        f"> 工具: B.Y. Pharma v0.1 (开源 Biotech BD 分析平台)",
         "",
         "---",
         "",
@@ -151,7 +151,7 @@ def generate_markdown_report(company_name: str, ticker: str,
     report.append("")
     report.append("*所有计算逻辑均为纯 Python 代码，可审计、可复现。*")
     report.append("")
-    report.append(f"*报告由 B.Y. PharmOver v0.1 自动生成 | {datetime.now().strftime('%Y-%m-%d')}*")
+    report.append(f"*报告由 B.Y. Pharma v0.1 自动生成 | {datetime.now().strftime('%Y-%m-%d')}*")
 
     return "\n".join(report)
 

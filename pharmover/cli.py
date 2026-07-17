@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-B.Y. PharmOver CLI — 四层架构的统一入口。
+B.Y. Pharma CLI — 四层架构的统一入口。
 
 用法:
   pharmover analyze ONC          # 百济神州一键分析
@@ -47,7 +47,7 @@ BEIGENE_PIPELINE = [
 
 
 def cmd_version():
-    print(f"B.Y. PharmOver v{__version__}")
+    print(f"B.Y. Pharma v{__version__}")
     print("四层架构 Biotech BD 分析平台")
     print()
     print("Layer 1 — 数据获取: SEC EDGAR / ClinicalTrials.gov → 自动爬取、解析")
@@ -69,7 +69,7 @@ def cmd_analyze(ticker: str = "ONC", methods: str = "all"):
         return
 
     print(f"\n{'='*60}")
-    print(f"  B.Y. PharmOver — {ticker} 一键分析")
+    print(f"  B.Y. Pharma — {ticker} 一键分析")
     print(f"{'='*60}")
 
     # ── Layer 1: 数据获取 ────────────────────────────
@@ -236,7 +236,7 @@ def cmd_mc(name: str, area: str, phase: str, peak: float, launch: int, expire: i
 # ──────────────────────────────────────────────────────
 
 HELP = """
-B.Y. PharmOver v{ver} — Biotech BD Agentic 分析平台
+B.Y. Pharma v{ver} — Biotech BD Agentic 分析平台
 
 用法:
   python -m pharmover.cli <command> [args]
